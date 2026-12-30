@@ -1,4 +1,3 @@
-import { urlencoded } from "express";
 import jwt from "jsonwebtoken";
 
 const genToken = async(userId) =>{
@@ -6,7 +5,7 @@ const genToken = async(userId) =>{
         let token = await jwt.sign({userId},process.env.JWT_SEVRET,{expiresIn:"7d"});
         return token;
     } catch (error) {
-        console.log("token erroe")
+        console.log("token error");
     }
 }
 

@@ -2,17 +2,17 @@ import mongoose from "mongoose";
 
 const userSchema = new mongoose.Schema({
     name:{
-        type:Stringn,
+        type:String,
         required: true,
     },
 
     email:{
-        type:Stringn,
+        type:String,
         required: true,
     },
 
     password:{
-        type:Stringn,
+        type:String,
         required: true,
     },
 
